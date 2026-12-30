@@ -1,4 +1,6 @@
 class Contact:
+    """A contact with a name, phone number and email."""
+
     def __init__(self, name, phone, email):
         if not name.strip():
             raise ValueError("name is empty")
