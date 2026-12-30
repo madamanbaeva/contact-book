@@ -20,3 +20,7 @@ class Contact:
 
     def __str__(self):
         return f"{self._name}: {self._phone}, {self._email}"
+
+    def is_valid_phone(self):
+        digits = self._phone.replace("+", "").replace(" ", "")
+        return digits.isdigit() and len(digits) == 11
